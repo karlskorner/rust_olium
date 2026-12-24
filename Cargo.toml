@@ -1,0 +1,5 @@
+[workspace]
+members = ["crates\app", "crates\functs"]
+resolver = "2"
+
+[dependencies]

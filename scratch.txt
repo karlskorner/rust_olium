@@ -1,0 +1,18 @@
+
+fn main() { 
+
+    //function 2
+    let name = String::from("Karl");
+    greet_user(&name);     // borrow the String as &str
+    println!("Name {name} still valid");
+    greet_user("Grace");           // literals are already &str
+    println!("Name: {name} still valid");
+    save_user(name);               // moves ownership; `name` can't be used afterward
+    println!("Name {name} no longer valid?");
+
+
+    //function  1
+    hello_world();
+
+}
+
